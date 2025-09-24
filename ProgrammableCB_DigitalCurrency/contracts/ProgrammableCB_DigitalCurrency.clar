@@ -364,7 +364,6 @@
         ERR_INVALID_PARAMETERS
     )
 )
-
 ;; Schedule future transfer
 (define-public (schedule-transfer 
     (recipient principal) 
