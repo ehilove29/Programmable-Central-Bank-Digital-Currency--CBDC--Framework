@@ -320,7 +320,6 @@
         ERR_UNAUTHORIZED
     )
 )
-
 ;; Execute conditional transfer
 (define-public (execute-conditional-transfer (transfer-id uint) (condition-proof uint))
     (match (map-get? conditional-transfers transfer-id)
