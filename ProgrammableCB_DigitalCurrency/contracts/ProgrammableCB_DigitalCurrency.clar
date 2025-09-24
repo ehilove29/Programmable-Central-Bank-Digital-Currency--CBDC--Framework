@@ -180,7 +180,6 @@
 ;; ===========================================
 ;; PUBLIC FUNCTIONS - BASIC CURRENCY OPERATIONS
 ;; ===========================================
-
 ;; Initialize account
 (define-public (initialize-account (account principal) (account-type (string-ascii 20)))
     (if (is-central-bank tx-sender)
