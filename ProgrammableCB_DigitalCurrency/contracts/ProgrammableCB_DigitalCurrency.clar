@@ -113,7 +113,6 @@
 (define-private (get-current-day)
     (/ (var-get transaction-counter) u1000) ;; Simplified day calculation
 )
-
 ;; Increment transaction counter
 (define-private (increment-tx-counter)
     (var-set transaction-counter (+ (var-get transaction-counter) u1))
