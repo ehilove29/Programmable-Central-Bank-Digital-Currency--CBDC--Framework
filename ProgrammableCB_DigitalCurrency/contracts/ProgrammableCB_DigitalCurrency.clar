@@ -196,7 +196,6 @@
         ERR_UNAUTHORIZED
     )
 )
-
 ;; Mint new currency
 (define-public (mint (recipient principal) (amount uint))
     (if (and (is-central-bank tx-sender) (is-system-operational))
