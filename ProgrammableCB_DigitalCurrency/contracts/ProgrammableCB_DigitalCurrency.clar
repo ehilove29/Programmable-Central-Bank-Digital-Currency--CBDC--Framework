@@ -242,7 +242,6 @@
         )
     )
 )
-
 ;; Standard transfer
 (define-public (transfer (recipient principal) (amount uint))
     (if (is-system-operational)
