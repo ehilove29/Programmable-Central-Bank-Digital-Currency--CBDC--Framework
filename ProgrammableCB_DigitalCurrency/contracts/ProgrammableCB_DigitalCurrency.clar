@@ -38,7 +38,6 @@
 ;; ===========================================
 ;; DATA MAPS
 ;; ===========================================
-
 ;; Account Management
 (define-map balances principal uint)
 (define-map account-status principal {
