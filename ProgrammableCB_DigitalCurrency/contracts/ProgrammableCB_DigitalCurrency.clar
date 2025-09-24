@@ -153,7 +153,6 @@
         )
     )
 )
-
 ;; Update daily transfer usage
 (define-private (update-daily-usage (account principal) (amount uint))
     (let (
