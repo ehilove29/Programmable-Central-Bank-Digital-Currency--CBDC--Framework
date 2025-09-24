@@ -407,7 +407,6 @@
         ERR_UNAUTHORIZED
     )
 )
-
 ;; Execute scheduled transfer
 (define-public (execute-scheduled-transfer (transfer-id uint))
     (match (map-get? scheduled-transfers transfer-id)
