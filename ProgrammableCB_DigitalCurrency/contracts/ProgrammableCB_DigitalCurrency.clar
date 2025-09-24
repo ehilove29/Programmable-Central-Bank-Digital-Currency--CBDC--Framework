@@ -50,7 +50,6 @@
 (define-map daily-transfer-limits principal uint)
 (define-map daily-transfer-used principal { amount: uint, day: uint })
 (define-map authorized-operators principal bool)
-
 ;; Programmable Features
 (define-map conditional-transfers uint {
     sender: principal,
