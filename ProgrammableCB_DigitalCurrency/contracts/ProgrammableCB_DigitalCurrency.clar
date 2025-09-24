@@ -135,7 +135,6 @@
 (define-private (is-valid-amount (amount uint))
     (and (> amount u0) (<= amount MAX_TRANSFER_AMOUNT))
 )
-
 ;; Check daily transfer limit
 (define-private (check-daily-limit (account principal) (amount uint))
     (let (
