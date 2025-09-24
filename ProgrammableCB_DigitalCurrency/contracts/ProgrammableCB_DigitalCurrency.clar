@@ -277,7 +277,6 @@
 ;; ===========================================
 ;; PROGRAMMABLE FEATURES
 ;; ===========================================
-
 ;; Create conditional transfer
 (define-public (create-conditional-transfer 
     (recipient principal) 
