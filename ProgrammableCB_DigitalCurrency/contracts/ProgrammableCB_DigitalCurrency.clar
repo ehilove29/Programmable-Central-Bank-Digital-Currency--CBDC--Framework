@@ -345,7 +345,6 @@
         ERR_INVALID_PARAMETERS
     )
 )
-
 ;; Cancel expired conditional transfer
 (define-public (cancel-conditional-transfer (transfer-id uint))
     (match (map-get? conditional-transfers transfer-id)
