@@ -46,7 +46,6 @@
     account-type: (string-ascii 20),
     created-at: uint
 })
-
 ;; Transfer Limits and Controls
 (define-map daily-transfer-limits principal uint)
 (define-map daily-transfer-used principal { amount: uint, day: uint })
